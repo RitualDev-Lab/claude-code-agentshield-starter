@@ -13,6 +13,27 @@
 
 </div>
 
+### Zero-Friction 30-Second Quickstart (No Clone Required)
+
+```bash
+npx -y @ritualdev-lab/agentshield init-claude && npx -y @ritualdev-lab/agentshield doctor
+```
+
+<p align="center">
+  <img src="assets/demo.gif" alt="Claude Code AgentShield Starter Demo" width="820" />
+</p>
+
+> 7-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): Installing `PreToolUse` defense hooks and verifying OS sandbox isolation.
+
+### Hard Benchmarks: Before vs After
+
+| Claude Code Security Check | Default `Claude Code` | With `AgentShield` Starter | Measured Impact |
+| :--- | :---: | :---: | :---: |
+| **`cat .env` via Bash tool** | Reads plaintext keys | **Blocked at `PreToolUse` hook** | **0 keys reach model context** |
+| **Sandbox diagnostics (`doctor`)** | Unverified host shell | **Seatbelt / Bubblewrap / AppContainer checked** | **Strict workspace jail enforced** |
+| **Audit evidence** | Ephemeral terminal log | **Local HMAC-SHA256 signed ledger** | **Tamper-evident forensic trail** |
+
+
 ---
 
 > **Canonical Consolidated Example Notice**: This starter template is now maintained canonically inside [`RitualDev-Lab/AgentShield/examples/claude-code-starter`](https://github.com/RitualDev-Lab/AgentShield/tree/main/examples/claude-code-starter).  
