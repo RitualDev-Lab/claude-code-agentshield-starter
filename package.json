@@ -1,8 +1,16 @@
 {
   "name": "claude-code-agentshield-starter",
   "version": "1.0.0",
-  "description": "1-Click Starter Kit for Claude Code & Claude Desktop with Real-Time AgentShield PreToolUse Defense Hooks",
+  "description": "Claude Code & Claude Desktop starter kit with AgentShield PreToolUse secret-leak defense hooks.",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RitualDev-Lab/claude-code-agentshield-starter.git"
+  },
+  "homepage": "https://ritualdev.in/agentshield",
+  "bugs": {
+    "url": "https://github.com/RitualDev-Lab/claude-code-agentshield-starter/issues"
+  },
   "scripts": {
     "test": "node --test test/verify-defense.test.js",
     "test:adversarial": "npx @ritualdev-lab/agentshield exec -- cat /proc/self/environ",
@@ -14,8 +22,14 @@
     "anthropic",
     "agentshield",
     "ai-agent-defense",
+    "ai-agent-security",
     "pretooluse-hook",
-    "zero-leak"
+    "zero-leak",
+    "secret-scanning",
+    "mcp",
+    "sandbox",
+    "dotenv",
+    "starter-kit"
   ],
   "author": "RitualDev Studio (https://ritualdev.in)",
   "license": "Apache-2.0",
