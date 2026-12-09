@@ -15,8 +15,14 @@
 
 ### Zero-Friction 30-Second Quickstart (No Clone Required)
 
+- **Supported Platforms & Runtimes:** Node.js `>= 20.0.0` on macOS (Apple Seatbelt kernel enforcement), Linux (Bubblewrap/Landlock defense-in-depth), and Windows (AST command firewall + AppContainer profiles).
+- **Run Without Installing vs Project Setup:** Execute once with `npx -y @ritualdev-lab/agentshield ...`, install as a project dependency (`npm install --save-dev @ritualdev-lab/agentshield`), or clone this starter repository.
+
 ```bash
 npx -y @ritualdev-lab/agentshield init-claude && npx -y @ritualdev-lab/agentshield doctor
+# Expected output:
+# ✓ Wired .claude/settings.json PreToolUse guardrails
+# ✓ Sandbox diagnostics passed (Node >= 20, workspace isolation ready)
 ```
 
 <p align="center">

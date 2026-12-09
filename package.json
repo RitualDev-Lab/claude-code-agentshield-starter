@@ -19,12 +19,11 @@
   "keywords": [
     "claude-code",
     "claude-desktop",
-    "anthropic",
     "agentshield",
     "ai-agent-defense",
     "ai-agent-security",
     "pretooluse-hook",
-    "zero-leak",
+    "secret-redaction",
     "secret-scanning",
     "mcp",
     "sandbox",
