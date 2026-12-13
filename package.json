@@ -14,7 +14,9 @@
   "scripts": {
     "test": "node --test test/verify-defense.test.js",
     "test:adversarial": "npx @ritualdev-lab/agentshield exec -- cat /proc/self/environ",
-    "scan": "npx @ritualdev-lab/agentshield scan ."
+    "scan": "npx @ritualdev-lab/agentshield scan .",
+    "ctx:bench": "npx -y @ritualdev-lab/ctxguard bench --sample",
+    "ctx:init": "npx -y @ritualdev-lab/ctxguard init --dry-run"
   },
   "keywords": [
     "claude-code",
@@ -33,6 +35,7 @@
   "author": "RitualDev Studio (https://ritualdev.in)",
   "license": "Apache-2.0",
   "dependencies": {
-    "@ritualdev-lab/agentshield": "^0.2.4"
+    "@ritualdev-lab/agentshield": "^0.2.4",
+    "@ritualdev-lab/ctxguard": "^0.1.3"
   }
 }

@@ -20,6 +20,8 @@
 
 ```bash
 npx -y @ritualdev-lab/agentshield init-claude && npx -y @ritualdev-lab/agentshield doctor
+# Cut multi-turn Claude Code token bloat (logs, AST skeletons & KV cache) alongside secret defense:
+npx -y @ritualdev-lab/ctxguard bench --sample && npx -y @ritualdev-lab/ctxguard init --policy
 # Expected output:
 # ✓ Wired .claude/settings.json PreToolUse guardrails
 # ✓ Sandbox diagnostics passed (Node >= 20, workspace isolation ready)
